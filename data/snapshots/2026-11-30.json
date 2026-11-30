@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-11-30T21:46:25+00:00",
+  "market_context": {
+    "SPY": {
+      "last": 732.08,
+      "change_5d_pct": 6.1278,
+      "above_sma50": false
+    },
+    "QQQ": {
+      "last": 658.03,
+      "change_5d_pct": 8.1486,
+      "above_sma50": false
+    },
+    "^VIX": {
+      "last": 21.96,
+      "change_5d_pct": -17.5056,
+      "above_sma50": true
+    }
+  },
+  "tickers": {
+    "INTC": {
+      "symbol": "INTC",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 59.12,
+        "change_1d_pct": 2.9965,
+        "change_5d_pct": 15.2886,
+        "change_20d_pct": -10.0973,
+        "sma20": 57.297,
+        "sma50": 85.6776,
+        "sma200": 87.7675,
+        "above_sma20": true,
+        "above_sma50": false,
+        "above_sma200": false,
+        "rsi14": 42.0582,
+        "macd": -7.4755,
+        "macd_signal": -9.1861,
+        "macd_hist": 1.7107,
+        "macd_hist_prev": 1.4186,
+        "bollinger_pct_b": 0.6503,
+        "atr14": 4.6057,
+        "realized_vol_20d": 1.0493,
+        "volume_vs_20d_avg": 0.5694,
+        "high_52w": 140.94,
+        "low_52w": 36.05
+      },
+      "options": {
+        "error": "no options data"
+      },
+      "next_earnings": null,
+      "recent_headlines": []
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 152.37,
+        "change_1d_pct": 1.2492,
+        "change_5d_pct": 21.3813,
+        "change_20d_pct": -25.5424,
+        "sma20": 166.7055,
+        "sma50": 200.8794,
+        "sma200": 202.5035,
+        "above_sma20": false,
+        "above_sma50": false,
+        "above_sma200": false,
+        "rsi14": 39.2182,
+        "macd": -15.5847,
+        "macd_signal": -16.1311,
+        "macd_hist": 0.5464,
+        "macd_hist_prev": -0.0917,
+        "bollinger_pct_b": 0.3286,
+        "atr14": 14.6519,
+        "realized_vol_20d": 1.2759,
+        "volume_vs_20d_avg": 3.0778,
+        "high_52w": 239.24,
+        "low_52w": 125.53
+      },
+      "options": {
+        "error": "no options data"
+      },
+      "next_earnings": null,
+      "recent_headlines": []
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 352.3859,
+        "change_1d_pct": -1.7164,
+        "change_5d_pct": 2.8684,
+        "change_20d_pct": 2.2505,
+        "sma20": 349.5408,
+        "sma50": 343.8011,
+        "sma200": 305.2706,
+        "above_sma20": true,
+        "above_sma50": true,
+        "above_sma200": true,
+        "rsi14": 53.6274,
+        "macd": 3.1541,
+        "macd_signal": 3.1516,
+        "macd_hist": 0.0024,
+        "macd_hist_prev": 0.2136,
+        "bollinger_pct_b": 0.6063,
+        "atr14": 7.5829,
+        "realized_vol_20d": 0.286,
+        "volume_vs_20d_avg": 1.2367,
+        "high_52w": 358.54,
+        "low_52w": 246.63
+      },
+      "options": {
+        "error": "no options data"
+      },
+      "next_earnings": null,
+      "recent_headlines": []
+    }
+  },
+  "quant_signals": {
+    "INTC": {
+      "score": -0.05,
+      "lean": "NO TRADE",
+      "reasons": [
+        "-0.05: below 200 SMA",
+        "+0.1: MACD histogram positive and rising",
+        "-0.05: RSI 42 bearish range",
+        "-0.05: SPY below 50 SMA"
+      ],
+      "warnings": []
+    },
+    "NVDA": {
+      "score": -0.2,
+      "lean": "PUT",
+      "reasons": [
+        "-0.15: price below 20 & 50 SMA (downtrend)",
+        "-0.05: below 200 SMA",
+        "+0.1: MACD histogram positive and rising",
+        "-0.05: RSI 39 bearish range",
+        "-0.05: SPY below 50 SMA"
+      ],
+      "warnings": []
+    },
+    "AAPL": {
+      "score": 0.2,
+      "lean": "CALL",
+      "reasons": [
+        "+0.15: price above 20 & 50 SMA (uptrend)",
+        "+0.05: above 200 SMA",
+        "+0.05: RSI 54 bullish range",
+        "-0.05: SPY below 50 SMA"
+      ],
+      "warnings": []
+    }
+  },
+  "price_sources": {
+    "INTC": "twelvedata",
+    "NVDA": "twelvedata",
+    "AAPL": "twelvedata"
+  }
+}
