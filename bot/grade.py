@@ -35,6 +35,22 @@ def save(rows: list[dict]) -> None:
         w.writerows(rows)
 
 
+def _history(symbol: str, start: date, today: date):
+    """Daily closes: Twelve Data first (same source as entry prices), Yahoo as fallback."""
+    try:
+        from bot import twelvedata
+        days = max(30, (today - start).days + 10)
+        df = twelvedata.daily_history(symbol, days=days)
+        return df[(df.index.date >= start) & (df.index.date <= today)]
+    except Exception:
+        pass
+    try:
+        hist = yf.Ticker(symbol).history(start=start, end=today + timedelta(days=1))
+        return hist if not hist.empty else None
+    except Exception:
+        return None
+
+
 def main() -> None:
     rows = load()
     today = date.today()
@@ -43,7 +59,10 @@ def main() -> None:
             continue
         start = datetime.strptime(r["date"], "%Y-%m-%d").date()
         h = int(r.get("horizon_days") or 5)
-        hist = yf.Ticker(r["symbol"]).history(start=start, end=today + timedelta(days=1))
+        hist = _history(r["symbol"], start, today)
+        if hist is None:
+            print(f"  could not fetch prices for {r['symbol']} ({r['date']}); will retry next run")
+            continue
         trading_days_after = hist[hist.index.date > start]
         if len(trading_days_after) < h:
             continue  # horizon not reached yet
