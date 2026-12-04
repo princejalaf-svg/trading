@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-04T21:46:05+00:00",
+  "market_context": {
+    "SPY": {
+      "last": 728.16,
+      "change_5d_pct": -0.022,
+      "above_sma50": false
+    },
+    "QQQ": {
+      "last": 654.57,
+      "change_5d_pct": 0.5499,
+      "above_sma50": false
+    },
+    "^VIX": {
+      "last": 21.67,
+      "change_5d_pct": -8.9878,
+      "above_sma50": true
+    }
+  },
+  "tickers": {
+    "INTC": {
+      "symbol": "INTC",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 58.45,
+        "change_1d_pct": -7.3105,
+        "change_5d_pct": 1.8293,
+        "change_20d_pct": 11.866,
+        "sma20": 57.9765,
+        "sma50": 80.6576,
+        "sma200": 88.0754,
+        "above_sma20": true,
+        "above_sma50": false,
+        "above_sma200": false,
+        "rsi14": 42.6729,
+        "macd": -4.8555,
+        "macd_signal": -6.9846,
+        "macd_hist": 2.1291,
+        "macd_hist_prev": 2.3691,
+        "bollinger_pct_b": 0.5371,
+        "atr14": 4.5321,
+        "realized_vol_20d": 0.9817,
+        "volume_vs_20d_avg": 0.0251,
+        "high_52w": 140.94,
+        "low_52w": 36.05
+      },
+      "options": {
+        "expiry": "2026-12-18",
+        "days_to_expiry": 14,
+        "all_expiries": [
+          "2026-12-04",
+          "2026-12-11",
+          "2026-12-18",
+          "2026-12-24",
+          "2026-12-31",
+          "2027-01-08",
+          "2027-01-15",
+          "2027-02-19",
+          "2027-03-19",
+          "2027-04-16",
+          "2027-06-17",
+          "2027-07-16"
+        ],
+        "atm_strike": 58.0,
+        "atm_iv": 0.7662,
+        "atm_call_price": 4.12,
+        "atm_put_price": 3.3,
+        "expected_move_dollars": 7.42,
+        "expected_move_pct": 12.6946,
+        "put_call_volume_ratio": 1.303,
+        "put_call_oi_ratio": 0.7227,
+        "skew_otm_put_minus_call_iv": 0.0146,
+        "max_pain": 55.0,
+        "unusual_activity": [
+          {
+            "type": "call",
+            "strike": 59.0,
+            "volume": 1634,
+            "oi": 848
+          },
+          {
+            "type": "put",
+            "strike": 53.0,
+            "volume": 9329,
+            "oi": 482
+          },
+          {
+            "type": "put",
+            "strike": 95.0,
+            "volume": 4715,
+            "oi": 2000
+          },
+          {
+            "type": "put",
+            "strike": 51.0,
+            "volume": 2522,
+            "oi": 386
+          }
+        ],
+        "iv_to_realized_vol": 0.7805
+      },
+      "next_earnings": [
+        "2027-01-28"
+      ],
+      "recent_headlines": []
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 138.66,
+        "change_1d_pct": -7.9099,
+        "change_5d_pct": -7.861,
+        "change_20d_pct": -23.6454,
+        "sma20": 157.0715,
+        "sma50": 194.7086,
+        "sma200": 201.7742,
+        "above_sma20": false,
+        "above_sma50": false,
+        "above_sma200": false,
+        "rsi14": 34.5053,
+        "macd": -13.5688,
+        "macd_signal": -14.6802,
+        "macd_hist": 1.1114,
+        "macd_hist_prev": 1.7379,
+        "bollinger_pct_b": 0.1672,
+        "atr14": 13.0229,
+        "realized_vol_20d": 1.2663,
+        "volume_vs_20d_avg": 0.0257,
+        "high_52w": 239.24,
+        "low_52w": 125.53
+      },
+      "options": {
+        "expiry": "2026-12-18",
+        "days_to_expiry": 14,
+        "all_expiries": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-09",
+          "2026-12-11",
+          "2026-12-18",
+          "2026-12-24",
+          "2026-12-31",
+          "2027-01-08",
+          "2027-01-15",
+          "2027-02-19",
+          "2027-03-19",
+          "2027-04-16"
+        ],
+        "atm_strike": 139.0,
+        "atm_iv": 0.6881,
+        "atm_call_price": 7.76,
+        "atm_put_price": 7.77,
+        "expected_move_dollars": 15.53,
+        "expected_move_pct": 11.2001,
+        "put_call_volume_ratio": 0.6282,
+        "put_call_oi_ratio": 0.857,
+        "skew_otm_put_minus_call_iv": 0.0364,
+        "max_pain": 165.0,
+        "unusual_activity": [
+          {
+            "type": "call",
+            "strike": 20.0,
+            "volume": 18760,
+            "oi": 162
+          },
+          {
+            "type": "call",
+            "strike": 145.0,
+            "volume": 15441,
+            "oi": 8722
+          },
+          {
+            "type": "call",
+            "strike": 21.0,
+            "volume": 5685,
+            "oi": 40
+          },
+          {
+            "type": "put",
+            "strike": 230.0,
+            "volume": 10489,
+            "oi": 2948
+          },
+          {
+            "type": "put",
+            "strike": 220.0,
+            "volume": 7097,
+            "oi": 3429
+          },
+          {
+            "type": "put",
+            "strike": 138.0,
+            "volume": 5906,
+            "oi": 5634
+          }
+        ],
+        "iv_to_realized_vol": 0.5434
+      },
+      "next_earnings": [
+        "2027-02-24"
+      ],
+      "recent_headlines": []
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 345.73,
+        "change_1d_pct": -0.3229,
+        "change_5d_pct": -3.5728,
+        "change_20d_pct": 0.4533,
+        "sma20": 351.1625,
+        "sma50": 344.6944,
+        "sma200": 307.0293,
+        "above_sma20": false,
+        "above_sma50": true,
+        "above_sma200": true,
+        "rsi14": 46.7296,
+        "macd": 1.4689,
+        "macd_signal": 2.5652,
+        "macd_hist": -1.0963,
+        "macd_hist_prev": -0.7887,
+        "bollinger_pct_b": 0.1922,
+        "atr14": 7.3371,
+        "realized_vol_20d": 0.1875,
+        "volume_vs_20d_avg": 0.0272,
+        "high_52w": 358.54,
+        "low_52w": 246.63
+      },
+      "options": {
+        "expiry": "2026-12-18",
+        "days_to_expiry": 14,
+        "all_expiries": [
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-09",
+          "2026-12-11",
+          "2026-12-18",
+          "2026-12-24",
+          "2026-12-31",
+          "2027-01-08",
+          "2027-01-15",
+          "2027-02-19",
+          "2027-03-19",
+          "2027-04-16"
+        ],
+        "atm_strike": 345.0,
+        "atm_iv": 0.2431,
+        "atm_call_price": 7.5,
+        "atm_put_price": 5.79,
+        "expected_move_dollars": 13.29,
+        "expected_move_pct": 3.844,
+        "put_call_volume_ratio": 1.2812,
+        "put_call_oi_ratio": 1.0524,
+        "skew_otm_put_minus_call_iv": 0.0652,
+        "max_pain": 320.0,
+        "unusual_activity": [
+          {
+            "type": "call",
+            "strike": 362.5,
+            "volume": 1018,
+            "oi": 919
+          },
+          {
+            "type": "call",
+            "strike": 347.5,
+            "volume": 612,
+            "oi": 309
+          }
+        ],
+        "iv_to_realized_vol": 1.2965
+      },
+      "next_earnings": [
+        "2027-01-28"
+      ],
+      "recent_headlines": []
+    }
+  },
+  "quant_signals": {
+    "INTC": {
+      "score": -0.1,
+      "lean": "NO TRADE",
+      "reasons": [
+        "-0.05: below 200 SMA",
+        "-0.05: RSI 43 bearish range",
+        "+0.05: P/C volume 1.30 very high (contrarian bullish)",
+        "-0.05: SPY below 50 SMA"
+      ],
+      "warnings": [
+        "earnings scheduled ['2027-01-28']: check if inside expiry window"
+      ]
+    },
+    "NVDA": {
+      "score": -0.3,
+      "lean": "PUT",
+      "reasons": [
+        "-0.15: price below 20 & 50 SMA (downtrend)",
+        "-0.05: below 200 SMA",
+        "-0.05: RSI 35 bearish range",
+        "-0.05: SPY below 50 SMA"
+      ],
+      "warnings": [
+        "earnings scheduled ['2027-02-24']: check if inside expiry window"
+      ]
+    },
+    "AAPL": {
+      "score": -0.15,
+      "lean": "NO TRADE",
+      "reasons": [
+        "+0.05: above 200 SMA",
+        "-0.1: MACD histogram negative and falling",
+        "-0.05: RSI 47 bearish range",
+        "-0.05: SPY below 50 SMA"
+      ],
+      "warnings": [
+        "earnings scheduled ['2027-01-28']: check if inside expiry window"
+      ]
+    }
+  },
+  "price_sources": {
+    "INTC": "twelvedata",
+    "NVDA": "twelvedata",
+    "AAPL": "twelvedata"
+  }
+}
