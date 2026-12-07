@@ -29,10 +29,16 @@ def load() -> list[dict]:
 
 
 def save(rows: list[dict]) -> None:
-    with LOG.open("w", newline="") as f:
+    """Write to a temp file and swap it in, so a bad row can never truncate the log."""
+    for r in rows:
+        if None in r:  # a row with more columns than the header (e.g. an unquoted comma)
+            raise ValueError(f"malformed row in {LOG.name} (extra columns): {r.get('date')} {r.get('symbol')}")
+    tmp = LOG.with_suffix(".csv.tmp")
+    with tmp.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+    tmp.replace(LOG)
 
 
 def _history(symbol: str, start: date, today: date):
