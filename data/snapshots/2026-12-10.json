@@ -1,0 +1,163 @@
+{
+  "generated_at": "2026-12-10T21:45:57+00:00",
+  "market_context": {
+    "SPY": {
+      "last": 703.42,
+      "change_5d_pct": -4.8378,
+      "above_sma50": false
+    },
+    "QQQ": {
+      "last": 632.21,
+      "change_5d_pct": -5.9435,
+      "above_sma50": false
+    },
+    "^VIX": {
+      "last": 26.23,
+      "change_5d_pct": 42.091,
+      "above_sma50": true
+    }
+  },
+  "tickers": {
+    "INTC": {
+      "symbol": "INTC",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 53.27,
+        "change_1d_pct": -7.437,
+        "change_5d_pct": -15.5249,
+        "change_20d_pct": -14.768,
+        "sma20": 57.256,
+        "sma50": 75.5912,
+        "sma200": 88.2811,
+        "above_sma20": false,
+        "above_sma50": false,
+        "above_sma200": false,
+        "rsi14": 38.6655,
+        "macd": -4.4873,
+        "macd_signal": -5.5598,
+        "macd_hist": 1.0725,
+        "macd_hist_prev": 1.4043,
+        "bollinger_pct_b": 0.1873,
+        "atr14": 4.4368,
+        "realized_vol_20d": 0.9486,
+        "volume_vs_20d_avg": 0.702,
+        "high_52w": 140.94,
+        "low_52w": 36.05
+      },
+      "options": {
+        "error": "no options data"
+      },
+      "next_earnings": null,
+      "recent_headlines": []
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 125.51,
+        "change_1d_pct": -5.5037,
+        "change_5d_pct": -16.6434,
+        "change_20d_pct": -27.7557,
+        "sma20": 147.6355,
+        "sma50": 186.9024,
+        "sma200": 200.5213,
+        "above_sma20": false,
+        "above_sma50": false,
+        "above_sma200": false,
+        "rsi14": 31.0117,
+        "macd": -15.1899,
+        "macd_signal": -14.7743,
+        "macd_hist": -0.4156,
+        "macd_hist_prev": -0.1154,
+        "bollinger_pct_b": 0.067,
+        "atr14": 12.4607,
+        "realized_vol_20d": 1.26,
+        "volume_vs_20d_avg": 2.4473,
+        "high_52w": 239.24,
+        "low_52w": 125.51
+      },
+      "options": {
+        "error": "no options data"
+      },
+      "next_earnings": null,
+      "recent_headlines": []
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "price_source": "twelvedata",
+      "technicals": {
+        "price": 341.39,
+        "change_1d_pct": -3.0885,
+        "change_5d_pct": -1.5742,
+        "change_20d_pct": -4.0042,
+        "sma20": 351.168,
+        "sma50": 345.8028,
+        "sma200": 308.6302,
+        "above_sma20": false,
+        "above_sma50": false,
+        "above_sma200": true,
+        "rsi14": 42.7873,
+        "macd": 0.6422,
+        "macd_signal": 1.7509,
+        "macd_hist": -1.1087,
+        "macd_hist_prev": -0.5061,
+        "bollinger_pct_b": -0.0525,
+        "atr14": 7.7236,
+        "realized_vol_20d": 0.1927,
+        "volume_vs_20d_avg": 1.4406,
+        "high_52w": 358.54,
+        "low_52w": 246.63
+      },
+      "options": {
+        "error": "no options data"
+      },
+      "next_earnings": null,
+      "recent_headlines": []
+    }
+  },
+  "quant_signals": {
+    "INTC": {
+      "score": -0.21,
+      "lean": "PUT",
+      "reasons": [
+        "-0.15: price below 20 & 50 SMA (downtrend)",
+        "-0.05: below 200 SMA",
+        "-0.05: RSI 39 bearish range",
+        "-0.05: SPY below 50 SMA",
+        "VIX 26.2 elevated: confidence haircut"
+      ],
+      "warnings": []
+    },
+    "NVDA": {
+      "score": -0.28,
+      "lean": "PUT",
+      "reasons": [
+        "-0.15: price below 20 & 50 SMA (downtrend)",
+        "-0.05: below 200 SMA",
+        "-0.1: MACD histogram negative and falling",
+        "-0.05: RSI 31 bearish range",
+        "-0.05: SPY below 50 SMA",
+        "VIX 26.2 elevated: confidence haircut"
+      ],
+      "warnings": []
+    },
+    "AAPL": {
+      "score": -0.21,
+      "lean": "PUT",
+      "reasons": [
+        "-0.15: price below 20 & 50 SMA (downtrend)",
+        "+0.05: above 200 SMA",
+        "-0.1: MACD histogram negative and falling",
+        "-0.05: RSI 43 bearish range",
+        "-0.05: SPY below 50 SMA",
+        "VIX 26.2 elevated: confidence haircut"
+      ],
+      "warnings": []
+    }
+  },
+  "price_sources": {
+    "INTC": "twelvedata",
+    "NVDA": "twelvedata",
+    "AAPL": "twelvedata"
+  }
+}
